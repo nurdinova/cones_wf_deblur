@@ -464,6 +464,7 @@ class WFDeblur3D:
         self.max_iter  = int(  params.get("max_iter", 20))
         self.tol       = float(params.get("tol",      0.0))
         self.verbose   = bool( params.get("verbose",  True))
+        self.debug   = bool( params.get("debug",  False))
 
         self._water = None
         self._fat   = None
